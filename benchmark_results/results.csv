@@ -1,0 +1,13 @@
+ell,k,operation,unit,samples,warmups,median,p95,min,max
+480,4,KeyGen (full key + PoP),ms,3,0,44435.7435,,42424.191,45429.9165
+480,4,KeyVerify,us,20,1,1308016.9500000002,1512630.6,1252919.7,1604639.3
+480,4,Sign (no self-verify or puncture),us,20,1,89840.65,99601.9,84328.0,193716.4
+480,4,Punc (existing full-table scan),us,20,1,23.85,39.8,21.0,40.1
+480,4,Sign + self-verify + Punc (wrapper),us,20,1,1558095.5,1664324.6,1500739.6,1692795.5
+480,4,"KeyAgg (n=10, validates PoPs)",us,3,0,13341854.6,,12473939.6,13684770.7
+480,4,"KeyAgg (n=10, pre-validated wrapper)",us,20,1,1814.8,2056.6,1726.4,2085.3
+480,4,"SigAgg (n=10, no per-share verify)",us,20,1,2081.4,2395.6,1963.1,2753.9
+480,4,"KeyAgg (n=100, validates PoPs)",us,1,0,132443798.0,,132443798.0,132443798.0
+480,4,"KeyAgg (n=100, pre-validated wrapper)",us,20,1,18090.75,19511.5,17451.4,19891.6
+480,4,"SigAgg (n=100, no per-share verify)",us,20,1,19993.65,21070.7,19543.9,21128.1
+480,4,Verify (100-signer aggregate),us,20,1,1463215.9,1646162.5,1342113.2,1666977.5
